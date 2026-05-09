@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 280" width="940" height="280" role="img" aria-label="IS Auto Garage">
+  <defs>
+    <linearGradient id="roof" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff7e3e"/>
+      <stop offset="55%" stop-color="#e8511f"/>
+      <stop offset="100%" stop-color="#a82a06"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="35%" stop-color="#dadcde"/>
+      <stop offset="60%" stop-color="#9ea2a8"/>
+      <stop offset="100%" stop-color="#5d6168"/>
+    </linearGradient>
+    <linearGradient id="wrench" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f4f5f7"/>
+      <stop offset="50%" stop-color="#b8bcc2"/>
+      <stop offset="100%" stop-color="#6c7079"/>
+    </linearGradient>
+    <linearGradient id="autoText" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff7e3e"/>
+      <stop offset="100%" stop-color="#c43d12"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Roof / sport silhouette -->
+  <path d="M210 70 C 290 25 430 8 580 18 C 690 25 760 45 800 75 L 760 100 C 700 80 620 70 540 72 C 430 74 340 90 280 110 Z" fill="url(#roof)"/>
+
+  <!-- Body main -->
+  <path d="M120 175
+           C 110 145 145 120 200 115
+           L 290 110
+           C 360 95 460 88 560 95
+           L 700 110
+           C 760 115 805 135 820 175
+           L 760 175
+           A 50 50 0 0 0 660 175
+           L 280 175
+           A 50 50 0 0 0 180 175
+           Z"
+        fill="url(#body)"/>
+
+  <!-- Hood line shadow -->
+  <path d="M260 130 L 380 116 L 380 122 L 270 138 Z" fill="#0d0d12" opacity="0.55"/>
+  <path d="M275 142 L 380 128 L 380 132 L 285 150 Z" fill="#0d0d12" opacity="0.45"/>
+  <path d="M290 154 L 380 140 L 380 144 L 295 162 Z" fill="#0d0d12" opacity="0.35"/>
+
+  <!-- Side mirror -->
+  <path d="M540 95 L 555 80 L 575 95 Z" fill="#3a3d44"/>
+
+  <!-- Left wheel = wrench (open end facing left) -->
+  <g transform="translate(230 175)">
+    <circle r="42" fill="url(#wrench)" stroke="#3a3d44" stroke-width="2"/>
+    <circle r="22" fill="#ffffff" stroke="#3a3d44" stroke-width="2"/>
+    <!-- wrench arm extending left -->
+    <path d="M -42 -10 L -120 -16 L -120 16 L -42 10 Z" fill="url(#wrench)" stroke="#3a3d44" stroke-width="2"/>
+    <!-- wrench head opening (hex shape) -->
+    <path d="M -120 -16 L -135 -22 L -150 -10 L -150 10 L -135 22 L -120 16 Z" fill="url(#wrench)" stroke="#3a3d44" stroke-width="2"/>
+    <path d="M -130 -8 L -142 -4 L -142 4 L -130 8 Z" fill="#0d0d12"/>
+  </g>
+
+  <!-- Right wheel = wrench (open end facing right) -->
+  <g transform="translate(710 175)">
+    <circle r="42" fill="url(#wrench)" stroke="#3a3d44" stroke-width="2"/>
+    <circle r="22" fill="#ffffff" stroke="#3a3d44" stroke-width="2"/>
+    <path d="M 42 -10 L 120 -16 L 120 16 L 42 10 Z" fill="url(#wrench)" stroke="#3a3d44" stroke-width="2"/>
+    <path d="M 120 -16 L 135 -22 L 150 -10 L 150 10 L 135 22 L 120 16 Z" fill="url(#wrench)" stroke="#3a3d44" stroke-width="2"/>
+    <path d="M 130 -8 L 142 -4 L 142 4 L 130 8 Z" fill="#0d0d12"/>
+  </g>
+
+  <!-- IS AUTO text -->
+  <g font-family="'Space Grotesk', 'Inter', sans-serif" font-weight="800" font-style="italic">
+    <text x="370" y="200" font-size="64" fill="#ffffff" stroke="#3a3d44" stroke-width="1.5">IS</text>
+    <text x="445" y="200" font-size="64" fill="url(#autoText)" stroke="#7d2706" stroke-width="1">AUTO</text>
+  </g>
+
+  <!-- Garage line -->
+  <line x1="370" y1="225" x2="425" y2="225" stroke="#9ea2a8" stroke-width="2"/>
+  <text x="435" y="232" font-family="'Inter', sans-serif" font-size="18" font-weight="500" fill="#6c7079" letter-spacing="2">Garage</text>
+  <line x1="510" y1="225" x2="565" y2="225" stroke="#9ea2a8" stroke-width="2"/>
+</svg>
